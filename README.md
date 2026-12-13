@@ -1,4 +1,4 @@
-# 巅峰狂飙 · APEX RUSH 3D
+# 巅峰狂飙 · APEX RUSH 3D DEMO
 
 双击 **APEX-RUSH.html**，使用支持 WebGL 的 Edge 或 Chrome 即可离线游玩。单文件内含原版富士山封面、渲染库、场景生成代码、音效和游戏逻辑，可单独复制。之前已打开游戏的玩家请刷新页面。
 
